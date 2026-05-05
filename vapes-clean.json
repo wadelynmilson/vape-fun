@@ -1,0 +1,622 @@
+[
+  {
+    "brand": "Foger",
+    "name": "Switch Pro 30K",
+    "full_title": "Foger Switch Pro 30K Disposable Pod (Requires Vape for Use)",
+    "price": "$14.88",
+    "puffs": "",
+    "nicotine": "",
+    "image": "https://www.eightvape.com/wp-content/uploads/2025/11/foger-switch-pro-30k-5-disposable-pod-main-330x330.webp",
+    "url": "https://www.eightvape.com/product/foger-switch-pro-30k-disposable-pod/"
+  },
+  {
+    "brand": "Geek Bar",
+    "name": "Pulse X 25000",
+    "full_title": "Geek Bar Pulse X 25000 Disposable Vape (5%, 25000 Puffs)",
+    "price": "$16.00",
+    "puffs": "25000",
+    "nicotine": "5",
+    "image": "https://www.eightvape.com/wp-content/uploads/2025/12/geek-bar-disposable-vape-geek-bar-pulse-x-25000-disposable-vape-5-25000-puffs-34817007714415-330x330.jpg",
+    "url": "https://www.eightvape.com/product/geek-bar-pulse-x-25000-disposable-vape/"
+  },
+  {
+    "brand": "Geek Bar",
+    "name": "Pulse 15000",
+    "full_title": "Geek Bar Pulse 15000 Disposable Vape (5%, 15000 Puffs)",
+    "price": "$14.48",
+    "puffs": "15000",
+    "nicotine": "5",
+    "image": "https://www.eightvape.com/wp-content/uploads/2025/12/geek-bar-disposable-vape-geek-bar-pulse-15000-disposable-vape-5-15000-puffs-34816437190767-330x330.jpg",
+    "url": "https://www.eightvape.com/product/geek-bar-pulse-15000-disposable-vape-5-10000-puffs/"
+  },
+  {
+    "brand": "MOTI",
+    "name": "NOVA 50K",
+    "full_title": "MOTI NOVA 50K Disposable Vape (5%, 50000 Puffs)",
+    "price": "$14.00",
+    "puffs": "50000",
+    "nicotine": "5",
+    "image": "https://www.eightvape.com/wp-content/uploads/2025/11/moti-vape-disposable-vape-moti-nova-50k-disposable-vape-5-50000-puffs-1141283796-330x330.webp",
+    "url": "https://www.eightvape.com/product/moti-nova-50k-disposable-vape/"
+  },
+  {
+    "brand": "VOOPOO",
+    "name": "NEXA Ultra 50K",
+    "full_title": "VOOPOO NEXA Ultra 50K Disposable Vape (5%, 50000 Puffs)",
+    "price": "$13.88",
+    "puffs": "50000",
+    "nicotine": "5",
+    "image": "https://www.eightvape.com/wp-content/uploads/2025/12/voopoo-disposable-vape-voopoo-nexa-ultra-50k-disposable-vape-5-50000-puffs-1204112596-330x330.webp",
+    "url": "https://www.eightvape.com/product/voopoo-nexa-ultra-50k-disposable-vape-5-50000-puffs/"
+  },
+  {
+    "brand": "Foger",
+    "name": "Switch Pro 30K",
+    "full_title": "Foger Switch Pro 30K Disposable Vape (5%, 30000 Puffs)",
+    "price": "$17.88",
+    "puffs": "30000",
+    "nicotine": "5",
+    "image": "https://www.eightvape.com/wp-content/uploads/2025/11/foger-disposable-vape-foger-switch-pro-30k-disposable-vape-330x330.webp",
+    "url": "https://www.eightvape.com/product/foger-switch-pro-30k-disposable/"
+  },
+  {
+    "brand": "Vaporesso",
+    "name": "DOJO iMate X 20K",
+    "full_title": "Vaporesso DOJO iMate X 20K Disposable Pod( Requires Kit for Use)",
+    "price": "$6.00",
+    "puffs": "",
+    "nicotine": "",
+    "image": "https://www.eightvape.com/wp-content/uploads/2025/12/vaporesso-disposable-vape-vaporesso-dojo-imate-x-20k-disposable-pod-1148768475-330x330.jpg",
+    "url": "https://www.eightvape.com/product/vaporesso-dojo-imate-x-20k-disposable-pod-requires-kit-for-use/"
+  },
+  {
+    "brand": "Lost Mary",
+    "name": "MT35000 Turbo",
+    "full_title": "Lost Mary MT35000 Turbo Disposable Vape (5%, 35000 Puffs)",
+    "price": "$14.88",
+    "puffs": "35000",
+    "nicotine": "5",
+    "image": "https://www.eightvape.com/wp-content/uploads/2025/11/lost-mary-disposable-vape-lost-mary-mt35000-turbo-disposable-vape-5-35000-puffs-1169130102-330x330.webp",
+    "url": "https://www.eightvape.com/product/lost-mary-mt35000-turbo/"
+  },
+  {
+    "brand": "Lost Mary",
+    "name": "Nera Fullview 70K",
+    "full_title": "Lost Mary Nera Fullview 70K Disposable Pod (Requires Kit for Use)",
+    "price": "$14.88",
+    "puffs": "",
+    "nicotine": "",
+    "image": "https://www.eightvape.com/wp-content/uploads/2025/11/lost-mary-disposable-vape-lost-mary-nera-fullview-70k-disposable-pod-5-70000-puffs-1198602578-330x330.webp",
+    "url": "https://www.eightvape.com/product/lost-mary-nera-fullview-70k-disposable-pod/"
+  },
+  {
+    "brand": "Vaporesso",
+    "name": "DOJO iMate X 40K",
+    "full_title": "Vaporesso DOJO iMate X 40K Disposable Pod( Requires Kit for Use)",
+    "price": "$9.88",
+    "puffs": "",
+    "nicotine": "",
+    "image": "https://www.eightvape.com/wp-content/uploads/2025/11/vaporesso-dojo-imate-x-40k-disposable-pod-requires-kit-for-use-330x330.webp",
+    "url": "https://www.eightvape.com/product/vaporesso-dojo-imate-x-40k-disposable-pod/"
+  },
+  {
+    "brand": "DOJO",
+    "name": "Sphere S 40K",
+    "full_title": "DOJO Sphere S 40K Disposable Vape (5%, 40000 Puffs)",
+    "price": "$14.88",
+    "puffs": "40000",
+    "nicotine": "5",
+    "image": "https://www.eightvape.com/wp-content/uploads/2025/11/dojo-sphere-s-40k-330x330.jpg",
+    "url": "https://www.eightvape.com/product/dojo-sphere-s-40k-disposable-vape/"
+  },
+  {
+    "brand": "Foger",
+    "name": "Bit 35K",
+    "full_title": "Foger Bit 35K Disposable Vape (5%, 35000 Puffs)",
+    "price": "$17.88",
+    "puffs": "35000",
+    "nicotine": "5",
+    "image": "https://www.eightvape.com/wp-content/uploads/2025/11/foger-bit-330x330.webp",
+    "url": "https://www.eightvape.com/product/foger-bit-35k-vape/"
+  },
+  {
+    "brand": "Foger",
+    "name": "Bit 35K",
+    "full_title": "Foger Bit 35K Disposable Vape (5%, 35000 Puffs)",
+    "price": "$17.88",
+    "puffs": "35000",
+    "nicotine": "5",
+    "image": "https://www.eightvape.com/wp-content/uploads/2025/11/foger-bit-330x330.webp",
+    "url": "https://www.eightvape.com/product/foger-bit-35k-vape/"
+  },
+  {
+    "brand": "Lost Mary",
+    "name": "Nera Fullview 70K Disposable Kit",
+    "full_title": "Lost Mary Nera Fullview 70K Disposable Kit (5%,70000 Puffs)",
+    "price": "$19.88",
+    "puffs": "70000",
+    "nicotine": "5",
+    "image": "https://www.eightvape.com/wp-content/uploads/2025/11/lost-mary-disposable-vape-lost-mary-nera-fullview-70k-disposable-kit-5-70000-puffs-1198583631-330x330.webp",
+    "url": "https://www.eightvape.com/product/lost-mary-nera-fullview-70k-disposable/"
+  },
+  {
+    "brand": "Vaporesso",
+    "name": "DOJO iMate X 40K Disposable Kit",
+    "full_title": "Vaporesso DOJO iMate X 40K Disposable Kit (5%, 40000 Puffs)",
+    "price": "$14.88",
+    "puffs": "40000",
+    "nicotine": "5",
+    "image": "https://www.eightvape.com/wp-content/uploads/2025/11/vaporesso-disposable-vape-vaporesso-dojo-imate-x-40k-disposable-kit-5-330x330.webp",
+    "url": "https://www.eightvape.com/product/vaporesso-dojo-imate-x-40k-disposable-kit/"
+  },
+  {
+    "brand": "DOJO",
+    "name": "Sphere S 40K",
+    "full_title": "DOJO Sphere S 40K Disposable Vape (5%, 40000 Puffs)  (Made in USA)",
+    "price": "$15.88",
+    "puffs": "40000",
+    "nicotine": "5",
+    "image": "https://www.eightvape.com/wp-content/uploads/2025/12/vaporesso-disposable-vape-dojo-sphere-s-40k-disposable-vape-5-40000-puffs-made-in-usa-1208314487-330x330.jpg",
+    "url": "https://www.eightvape.com/product/dojo-sphere-s-40k-disposable-vape-usa/"
+  },
+  {
+    "brand": "VOOPOO",
+    "name": "NEXA Ultra II 50K",
+    "full_title": "VOOPOO NEXA Ultra II 50K Disposable Vape (5%, 50000 Puffs)",
+    "price": "$14.88",
+    "puffs": "50000",
+    "nicotine": "5",
+    "image": "https://www.eightvape.com/wp-content/uploads/2025/11/voopoo-disposable-vape-voopoo-nexa-ultra-ii-50k-disposable-vape-5-50000-puffs-1203153175-330x330.webp",
+    "url": "https://www.eightvape.com/product/voopoo-nexa-ultra-ii-50k-disposable-vape/"
+  },
+  {
+    "brand": "Off-Stamp",
+    "name": "X-CUBE Crystal 35K Disposable Kit",
+    "full_title": "Off-Stamp X-CUBE Crystal 35K Disposable Kit (5%, 35000 Puffs)",
+    "price": "$14.88",
+    "puffs": "35000",
+    "nicotine": "5",
+    "image": "https://www.eightvape.com/wp-content/uploads/2025/11/lost-mary-disposable-vape-off-stamp-x-cube-crystal-25k-disposable-kit-5-25000-puffs-1186214465-330x330.webp",
+    "url": "https://www.eightvape.com/product/off-stamp-x-cube-crystal-35k-disposable-kit/"
+  },
+  {
+    "brand": "SKE",
+    "name": "CRYSTAL VISION 30K",
+    "full_title": "SKE CRYSTAL VISION 30K Disposable Vape (5%, 30000 Puffs)",
+    "price": "$10.66",
+    "puffs": "30000",
+    "nicotine": "5",
+    "image": "https://www.eightvape.com/wp-content/uploads/2025/12/ske-disposable-vape-ske-crystal-vision-30k-disposable-vape-5-30000-puffs-1209646961-330x330.webp",
+    "url": "https://www.eightvape.com/product/ske-crystal-vision-30k-disposable-vape-5-30000-puffs/"
+  },
+  {
+    "brand": "Pyne",
+    "name": "Pod Click 40K",
+    "full_title": "Pyne Pod Click 40K Disposable Vape Kit (5%, 40000 Puffs)",
+    "price": "$9.88",
+    "puffs": "40000",
+    "nicotine": "5",
+    "image": "https://www.eightvape.com/wp-content/uploads/2025/12/pyne-pod-disposable-vape-pyne-pod-click-40k-disposable-vape-kit-5-40000-puffs-1186431792-330x330.webp",
+    "url": "https://www.eightvape.com/product/pyne-pod-click-40k-disposable-vape-kit/"
+  },
+  {
+    "brand": "JNR",
+    "name": "Stellarc 100K Disposable Kit",
+    "full_title": "JNR Stellarc 100K Disposable Kit (5%, 100000 Puffs)",
+    "price": "$21.00",
+    "puffs": "100000",
+    "nicotine": "5",
+    "image": "https://www.eightvape.com/wp-content/uploads/2025/11/jnr-stellarc-100k-disposable-vape-kit-330x330.webp",
+    "url": "https://www.eightvape.com/product/jnr-stellarc-100k-disposable-vape-kit/"
+  },
+  {
+    "brand": "VOOPOO",
+    "name": "NEXA PIX 35K",
+    "full_title": "VOOPOO NEXA PIX 35K Disposable Vape (5%, 35000 Puffs)",
+    "price": "$14.88",
+    "puffs": "35000",
+    "nicotine": "5",
+    "image": "https://www.eightvape.com/wp-content/uploads/2025/11/voopoo-disposable-vape-nexa-pix-35k-disposable-vape-5-35000-puffs-1174799848-330x330.webp",
+    "url": "https://www.eightvape.com/product/nexa-pix-35k-disposable-vape/"
+  },
+  {
+    "brand": "iJoy",
+    "name": "XP50000",
+    "full_title": "iJoy XP50000 Disposable Vape (5%, 50000 Puffs)",
+    "price": "$14.88",
+    "puffs": "50000",
+    "nicotine": "5",
+    "image": "https://www.eightvape.com/wp-content/uploads/2026/01/10001-330x330.jpeg",
+    "url": "https://www.eightvape.com/product/ijoy-xp50000-disposable/"
+  },
+  {
+    "brand": "Off-Stamp",
+    "name": "X-CUBE Ice 25K",
+    "full_title": "Off-Stamp X-CUBE Ice 25K Disposable Pod (Requires Kit for Use)",
+    "price": "$10.88",
+    "puffs": "",
+    "nicotine": "",
+    "image": "https://www.eightvape.com/wp-content/uploads/2025/12/lost-mary-disposable-vape-off-stamp-x-cube-ice-25k-disposable-pod-5-25000-puffs-1161615259-330x330.webp",
+    "url": "https://www.eightvape.com/product/off-stamp-x-cube-ice-25k-disposable-pod/"
+  },
+  {
+    "brand": "Oxbar",
+    "name": "ASTRO MAZE 50K NIC Control",
+    "full_title": "OXBAR ASTRO MAZE 50K NIC Control Disposable Vape (5%, 50000 Puffs)",
+    "price": "$16.88",
+    "puffs": "50000",
+    "nicotine": "5",
+    "image": "https://www.eightvape.com/wp-content/uploads/2025/12/oxbar-disposable-vape-oxbar-astro-maze-50k-nic-control-disposable-vape-5-50000-puffs-1182044172-330x330.webp",
+    "url": "https://www.eightvape.com/product/oxbar-astro-maze-50k-disposable-vape/"
+  },
+  {
+    "brand": "Geek Bar",
+    "name": "Hookah X 25K Disposable",
+    "full_title": "Geek Bar Hookah X 25K Disposable (5%, 25000 Puffs)",
+    "price": "$14.88",
+    "puffs": "25000",
+    "nicotine": "5",
+    "image": "https://www.eightvape.com/wp-content/uploads/2026/02/geek-bar-hookah-x-25k-disposable-18ml-50mg-image-330x330.webp",
+    "url": "https://www.eightvape.com/product/geek-bar-hookah-x-25k-disposable/"
+  },
+  {
+    "brand": "Rodman",
+    "name": "MVP 65K Ice Control",
+    "full_title": "Rodman MVP 65K Ice Control Disposable Vape (5%, 65000 Puffs)",
+    "price": "$14.88",
+    "puffs": "65000",
+    "nicotine": "5",
+    "image": "https://www.eightvape.com/wp-content/uploads/2025/12/rodman-disposable-vape-white-peach-raspberry-rodman-mvp-65k-ice-control-disposable-vape-5-65000-puffs-1197979644-330x330.jpg",
+    "url": "https://www.eightvape.com/product/rodman-mvp-65k-ice-control-disposable-vape-5-65000-puffs/"
+  },
+  {
+    "brand": "Off-Stamp",
+    "name": "X-CUBE Sweet 25K",
+    "full_title": "Off-Stamp X-CUBE Sweet 25K Disposable Pod (Requires Kit for Use)",
+    "price": "$9.88",
+    "puffs": "",
+    "nicotine": "",
+    "image": "https://www.eightvape.com/wp-content/uploads/2026/01/10001-1-330x330.jpeg",
+    "url": "https://www.eightvape.com/product/off-stamp-x-cube-sweet-25k-disposable-pod/"
+  },
+  {
+    "brand": "Vozol",
+    "name": "Mega 50K",
+    "full_title": "Vozol Mega 50K Disposable Pod (Requires Kit for Use)",
+    "price": "$15.88",
+    "puffs": "",
+    "nicotine": "",
+    "image": "https://www.eightvape.com/wp-content/uploads/2025/12/vozol-disposable-vape-vozol-mega-50k-disposable-pod-requires-kit-for-use-1209982180-330x330.webp",
+    "url": "https://www.eightvape.com/product/vozol-mega-50k-disposable-pod-requires-kit-for-use/"
+  },
+  {
+    "brand": "Dinner",
+    "name": "Lady GALAX 60K",
+    "full_title": "Dinner Lady GALAX 60K Disposable Vape (5%, 60000 Puffs)",
+    "price": "$18.88",
+    "puffs": "60000",
+    "nicotine": "5",
+    "image": "https://www.eightvape.com/wp-content/uploads/2026/01/dinner-lady-disposable-vape-dinner-lady-60k-disposable-vape-5-60000-puffs-1207392396-330x330.webp",
+    "url": "https://www.eightvape.com/product/dinner-lady-60k-disposable-vape/"
+  },
+  {
+    "brand": "Pyne",
+    "name": "Pod Click 40K",
+    "full_title": "Pyne Pod Click 40K Disposable Vape Pod (Requires Kit for Use)",
+    "price": "$9.68",
+    "puffs": "",
+    "nicotine": "",
+    "image": "https://www.eightvape.com/wp-content/uploads/2025/12/pyne-pod-disposable-vape-pyne-pod-click-40k-disposable-vape-pod-5-40000-puffs-1186749548-330x330.webp",
+    "url": "https://www.eightvape.com/product/pyne-pod-click-40k-disposable-vape-pod-requires-kit-for-use/"
+  },
+  {
+    "brand": "Vapgo",
+    "name": "PUFFUP vilso NIX 25K",
+    "full_title": "Vapgo PUFFUP vilso NIX 25K Disposable Vape (5%, 25000 Puffs)",
+    "price": "$9.66",
+    "puffs": "25000",
+    "nicotine": "5",
+    "image": "https://www.eightvape.com/wp-content/uploads/2025/11/vapgo-disposable-vape-vapgo-puffup-vilso-nix-25k-330x330.webp",
+    "url": "https://www.eightvape.com/product/vapgo-puffup-vilso-nix-25k-disposable-vape/"
+  },
+  {
+    "brand": "Lost Mary",
+    "name": "Ultrasonic 35K",
+    "full_title": "Lost Mary Ultrasonic 35K Disposable Vape (5%, 35000 Puffs)",
+    "price": "$15.88",
+    "puffs": "35000",
+    "nicotine": "5",
+    "image": "https://www.eightvape.com/wp-content/uploads/2025/12/lost-mary-ultrasonic-disposable-vapes-330x330.webp",
+    "url": "https://www.eightvape.com/product/lost-mary-ultrasonic-35k-disposable-vape/"
+  },
+  {
+    "brand": "DOJO",
+    "name": "PIXEL 35000",
+    "full_title": "DOJO PIXEL 35000 Disposable Vape (5%, 35000 Puffs)",
+    "price": "$13.88",
+    "puffs": "35000",
+    "nicotine": "5",
+    "image": "https://www.eightvape.com/wp-content/uploads/2025/11/vaporesso-disposable-vape-dojo-pixel-35000-330x330.webp",
+    "url": "https://www.eightvape.com/product/dojo-pixel-35000-disposable-vape/"
+  },
+  {
+    "brand": "REIGN",
+    "name": "BAR Mana 50K SWEET-ICE Control Disposable",
+    "full_title": "REIGN BAR Mana 50K SWEET-ICE Control Disposable (5%, 50000 Puffs)",
+    "price": "$15.88",
+    "puffs": "50000",
+    "nicotine": "5",
+    "image": "https://www.eightvape.com/wp-content/uploads/2025/12/reign-bar-disposable-vape-reign-bar-mana-50k-disposable-vape-5-50000-puffs-1210817547-330x330.webp",
+    "url": "https://www.eightvape.com/product/reign-bar-mana-50k-disposable/"
+  },
+  {
+    "brand": "REIGN",
+    "name": "BAR Palette 50K Flavor-Switchable Disposable",
+    "full_title": "REIGN BAR Palette 50K Flavor-Switchable Disposable (5%, 50000 Puffs)",
+    "price": "$15.88",
+    "puffs": "50000",
+    "nicotine": "5",
+    "image": "https://www.eightvape.com/wp-content/uploads/2025/12/reign-bar-disposable-vape-reign-bar-palette-50k-disposable-vape-5-50000-puffs-1210670536-330x330.webp",
+    "url": "https://www.eightvape.com/product/reign-bar-palette-50k-disposable/"
+  },
+  {
+    "brand": "Off-Stamp",
+    "name": "X-CUBE Classic 25K",
+    "full_title": "Off-Stamp X-CUBE Classic 25K Disposable Pod (Requires Kit for Use)",
+    "price": "$10.88",
+    "puffs": "",
+    "nicotine": "",
+    "image": "https://www.eightvape.com/wp-content/uploads/2026/01/10001-330x330.jpg",
+    "url": "https://www.eightvape.com/product/off-stamp-x-cube-classic-25k-disposable-pod/"
+  },
+  {
+    "brand": "Off-Stamp",
+    "name": "X-CUBE 25K Disposable Kit",
+    "full_title": "Off-Stamp X-CUBE 25K Disposable Kit (5%, 25000 Puffs)",
+    "price": "$15.88",
+    "puffs": "25000",
+    "nicotine": "5",
+    "image": "https://www.eightvape.com/wp-content/uploads/2025/12/Off-Stamp-X-Cube-Kit-330x330.webp",
+    "url": "https://www.eightvape.com/product/off-stamp-x-cube-25k-disposable-kit/"
+  },
+  {
+    "brand": "Adjust",
+    "name": "Myrusher 40K",
+    "full_title": "Adjust Myrusher 40K Disposable Vape (5%, 40000 Puffs)",
+    "price": "$13.88",
+    "puffs": "40000",
+    "nicotine": "5",
+    "image": "https://www.eightvape.com/wp-content/uploads/2025/11/adjust-disposable-vape-adjust-myrusher-40k-disposable-vape-5-40000-puffs-1200377347-330x330.webp",
+    "url": "https://www.eightvape.com/product/adjust-myrusher-40k-disposable-vape/"
+  },
+  {
+    "brand": "Vaporesso",
+    "name": "DOJO iMate X 20K Disposable Kit",
+    "full_title": "Vaporesso DOJO iMate X 20K Disposable Kit (5%, 20000 Puffs)",
+    "price": "$13.88",
+    "puffs": "20000",
+    "nicotine": "5",
+    "image": "https://www.eightvape.com/wp-content/uploads/2025/12/vaporesso-disposable-vape-vaporesso-dojo-imate-x-20k-disposable-kit-5-20000-puffs-1153020348-330x330.webp",
+    "url": "https://www.eightvape.com/product/vaporesso-dojo-imate-x-20k-disposable-kit-5-20000-puffs/"
+  },
+  {
+    "brand": "Vozol",
+    "name": "Mega 50K Disposable Kit",
+    "full_title": "Vozol Mega 50K Disposable Kit (5%,50000 Puffs)",
+    "price": "$18.88",
+    "puffs": "50000",
+    "nicotine": "5",
+    "image": "https://www.eightvape.com/wp-content/uploads/2025/12/vozol-disposable-vape-vozol-mega-50k-disposable-kit-5-50000-puffs-1209784783-330x330.webp",
+    "url": "https://www.eightvape.com/product/vozol-mega-50k-disposable-kit-550000-puffs/"
+  },
+  {
+    "brand": "Suonon",
+    "name": "Donete 50K",
+    "full_title": "Suonon Donete 50K Disposable Vape (5%, 50000 Puffs)",
+    "price": "$15.88",
+    "puffs": "50000",
+    "nicotine": "5",
+    "image": "https://www.eightvape.com/wp-content/uploads/2025/11/suonon-disposable-vape-suonon-donete-50k-disposable-vape-5-50000-puffs-1186749533-330x330.webp",
+    "url": "https://www.eightvape.com/product/suonon-donete-50k-disposable-vape/"
+  },
+  {
+    "brand": "Oxbar",
+    "name": "X Pod Juice Magic Maze 2.0 30K",
+    "full_title": "OXBAR X Pod Juice Magic Maze 2.0 30K Disposable Vape ( 5%, 30000 Puffs)",
+    "price": "$13.88",
+    "puffs": "30000",
+    "nicotine": "5",
+    "image": "https://www.eightvape.com/wp-content/uploads/2025/12/oxbar-disposable-vape-oxbar-x-pod-juice-magic-maze-2-0-30k-disposable-vape-5-30000-puffs-33766936281199-330x330.jpg",
+    "url": "https://www.eightvape.com/product/oxbar-x-pod-juice-magic-maze-2-30k-disposable/"
+  },
+  {
+    "brand": "One",
+    "name": "Tank 40K Ice Control",
+    "full_title": "One Tank 40K Ice Control Disposable Vape (5%, 40000 Puffs)",
+    "price": "$16.88",
+    "puffs": "40000",
+    "nicotine": "5",
+    "image": "https://www.eightvape.com/wp-content/uploads/2025/12/one-tank-disposable-vape-one-tank-40k-disposable-vape-5-40000-puffs-1198706374-330x330.webp",
+    "url": "https://www.eightvape.com/product/one-tank-40k-ice-control-disposable-vape-5-40000-puffs/"
+  },
+  {
+    "brand": "OVNS",
+    "name": "Puff Geek Truth Puff",
+    "full_title": "OVNS Puff Geek Truth Puff Disposable Vape Kit (5%, 18.5ml)",
+    "price": "$12.88",
+    "puffs": "",
+    "nicotine": "5",
+    "image": "https://www.eightvape.com/wp-content/uploads/2025/12/ovns-disposable-vape-ovns-puff-geek-truth-puff-disposable-vape-kit-5-18-5ml-1194135789-330x330.webp",
+    "url": "https://www.eightvape.com/product/ovns-puff-geek-truth-puff-disposable-vape-kit/"
+  },
+  {
+    "brand": "Flum",
+    "name": "Pebble",
+    "full_title": "Flum Pebble Disposable Vape (5%, 6000 Puffs)",
+    "price": "$16.88",
+    "puffs": "6000",
+    "nicotine": "5",
+    "image": "https://www.eightvape.com/wp-content/uploads/2025/12/flum-disposable-vape-flum-pebble-disposable-vape-5-6000-puffs-35232364036207-330x330.jpg",
+    "url": "https://www.eightvape.com/product/flum-pebble-disposable-vape-5-6000-puffs/"
+  },
+  {
+    "brand": "Vapgo",
+    "name": "VIRAL 50K SWEET-ICE-NIC Control",
+    "full_title": "Vapgo VIRAL 50K SWEET-ICE-NIC Control Disposable Vape (5%, 50000 Puffs)",
+    "price": "$15.88",
+    "puffs": "50000",
+    "nicotine": "5",
+    "image": "https://www.eightvape.com/wp-content/uploads/2025/12/vapgo-disposable-vape-vapgo-viral-50k-ice-control-disposable-vape-5-50000-puffs-1170713010-330x330.webp",
+    "url": "https://www.eightvape.com/product/vapgo-viral-50k-sweet-ice-nic-control-disposable-vape-5-50000-puffs/"
+  },
+  {
+    "brand": "Puffmi",
+    "name": "Flora 40K",
+    "full_title": "Puffmi Flora 40K Disposable Vape (5%, 40000 Puffs)",
+    "price": "$14.88",
+    "puffs": "40000",
+    "nicotine": "5",
+    "image": "https://www.eightvape.com/wp-content/uploads/2025/12/puffmi-disposable-vape-puffmi-flora-40k-disposable-vape-5-40000-puffs-1209992832-330x330.webp",
+    "url": "https://www.eightvape.com/product/puffmi-flora-40k-disposable-vape-5-40000-puffs/"
+  },
+  {
+    "brand": "iJoy",
+    "name": "XP50000",
+    "full_title": "iJoy XP50000 Disposable Vape (0%, 50000 Puffs)",
+    "price": "$14.88",
+    "puffs": "50000",
+    "nicotine": "0",
+    "image": "https://www.eightvape.com/wp-content/uploads/2026/04/iJoy-XP50000-Disposable-330x330.jpg",
+    "url": "https://www.eightvape.com/product/ijoy-xp50000-zero-nicotine-disposable/"
+  },
+  {
+    "brand": "VAPGO",
+    "name": "Chill Shisha 30K Ice Control",
+    "full_title": "VAPGO Chill Shisha 30K Ice Control Disposable Vape (0.6% 30,000 Puffs)",
+    "price": "$14.88",
+    "puffs": "30000",
+    "nicotine": "0.6",
+    "image": "https://www.eightvape.com/wp-content/uploads/2026/01/vapgo-disposable-vape-vapgo-chill-shisha-30k-3-level-control-disposable-0-6-30-000-puffs-1149979019-330x330.webp",
+    "url": "https://www.eightvape.com/product/vapgo-chill-shisha-30k-ice-control-disposable-vape-0-6-30000-puffs/"
+  },
+  {
+    "brand": "DOJO",
+    "name": "Sphere S 40K Tobacco Disposable",
+    "full_title": "DOJO Sphere S 40K Tobacco Disposable",
+    "price": "$15.88",
+    "puffs": "",
+    "nicotine": "",
+    "image": "https://www.eightvape.com/wp-content/uploads/2026/04/vaporesso-disposable-vape-fcuking-fab-dojo-sphere-s-40k-disposable-vape-5-40000-puffs-1195028744-330x330.webp",
+    "url": "https://www.eightvape.com/product/dojo-sphere-s-tobacco-disposable/"
+  },
+  {
+    "brand": "Raz",
+    "name": "VUE 50K Disposable Kit",
+    "full_title": "RAZ VUE 50K Disposable Kit (5%,50000 Puffs)",
+    "price": "$19.88",
+    "puffs": "50000",
+    "nicotine": "5",
+    "image": "https://www.eightvape.com/wp-content/uploads/2026/02/raz-vue-50k-disposable-kit-image-330x330.webp",
+    "url": "https://www.eightvape.com/product/raz-vue-50k-disposable-kit/"
+  },
+  {
+    "brand": "iJoy",
+    "name": "XP100K",
+    "full_title": "iJoy XP100K Disposable Pod (Requires Kit for Use)",
+    "price": "$13.88",
+    "puffs": "",
+    "nicotine": "",
+    "image": "https://www.eightvape.com/wp-content/uploads/2026/03/iJoy-XP100K-Disposable-Pod-330x216.png",
+    "url": "https://www.eightvape.com/product/ijoy-xp100k-disposable-pod/"
+  },
+  {
+    "brand": "iJoy",
+    "name": "XP35000",
+    "full_title": "iJoy XP35000 Disposable Vape (5%, 35000 Puffs)",
+    "price": "$13.88",
+    "puffs": "35000",
+    "nicotine": "5",
+    "image": "https://www.eightvape.com/wp-content/uploads/2026/04/iJoy-XP35000-Disposable-Kit-330x330.png",
+    "url": "https://www.eightvape.com/product/ijoy-xp35000-disposable/"
+  },
+  {
+    "brand": "DOJO",
+    "name": "iMate X 40K Tobacco Disposable Kit",
+    "full_title": "DOJO iMate X 40K Tobacco Disposable Kit",
+    "price": "$15.88",
+    "puffs": "",
+    "nicotine": "",
+    "image": "https://www.eightvape.com/wp-content/uploads/2026/04/vaporesso-disposable-vape-tobacco-vaporesso-dojo-imate-x-40k-tobacco-disposable-kit-5-40000-puffs-1207392392-330x330.webp",
+    "url": "https://www.eightvape.com/product/vaporesso-dojo-imate-x-40k-tobacco-disposable-kit/"
+  },
+  {
+    "brand": "Geek Bar",
+    "name": "Mate 60K Disposable Kit",
+    "full_title": "Geek Bar Mate 60K Disposable Kit (5%, 60000 Puffs)",
+    "price": "$17.88",
+    "puffs": "60000",
+    "nicotine": "5",
+    "image": "https://www.eightvape.com/wp-content/uploads/2026/03/geek-bar-mate-60k-330x330.webp",
+    "url": "https://www.eightvape.com/product/geek-bar-mate-60k-disposable-kit/"
+  },
+  {
+    "brand": "Foger",
+    "name": "Switch Pro 30K Tobacco",
+    "full_title": "Foger Switch Pro 30K Tobacco Disposable Pod (Requires Vape for Use)",
+    "price": "$14.88",
+    "puffs": "",
+    "nicotine": "",
+    "image": "https://www.eightvape.com/wp-content/uploads/2026/04/foger-disposable-vape-tobacco-foger-switch-pro-30k-tobacco-disposable-pod-330x330.webp",
+    "url": "https://www.eightvape.com/product/foger-switch-pro-30k-tobacco-disposable-pod/"
+  },
+  {
+    "brand": "Foger",
+    "name": "Switch Pro 30K Tobacco Disposable Kit",
+    "full_title": "Foger Switch Pro 30K Tobacco Disposable Kit",
+    "price": "$17.88",
+    "puffs": "",
+    "nicotine": "",
+    "image": "https://www.eightvape.com/wp-content/uploads/2026/04/foger-disposable-vape-tobacco-foger-switch-pro-30k-tobacco-disposable-vape-5-30000-puffs-1207392387-330x330.webp",
+    "url": "https://www.eightvape.com/product/foger-switch-pro-30k-tobacco-disposable/"
+  },
+  {
+    "brand": "Foger",
+    "name": "Switch Pro 30K Tobacco Disposable Kit",
+    "full_title": "Foger Switch Pro 30K Tobacco Disposable Kit",
+    "price": "$17.88",
+    "puffs": "",
+    "nicotine": "",
+    "image": "https://www.eightvape.com/wp-content/uploads/2026/04/foger-disposable-vape-tobacco-foger-switch-pro-30k-tobacco-disposable-vape-5-30000-puffs-1207392387-330x330.webp",
+    "url": "https://www.eightvape.com/product/foger-switch-pro-30k-tobacco-disposable/"
+  },
+  {
+    "brand": "Raz",
+    "name": "VUE 50K",
+    "full_title": "RAZ VUE 50K Disposable Pod (Requires Kit for Use)",
+    "price": "$16.88",
+    "puffs": "",
+    "nicotine": "",
+    "image": "https://www.eightvape.com/wp-content/uploads/2026/02/raz-vue-50k-disposable-pod-image-330x330.webp",
+    "url": "https://www.eightvape.com/product/raz-vue-50k-disposable-pod/"
+  },
+  {
+    "brand": "Flum",
+    "name": "UT Bar 50K Disposable",
+    "full_title": "Flum UT Bar 50K Disposable (5%, 50000 Puffs)",
+    "price": "$18.88",
+    "puffs": "50000",
+    "nicotine": "5",
+    "image": "https://www.eightvape.com/wp-content/uploads/2026/04/flum-disposable-vape-flum-ut50000-disposable-vape-1170307654-330x330.webp",
+    "url": "https://www.eightvape.com/product/flum-ut-bar-50k-disposable/"
+  },
+  {
+    "brand": "Geek Bar",
+    "name": "Digiflavor BRK 20k Disposable Battery",
+    "full_title": "Geek Bar Digiflavor BRK 20k Disposable Battery",
+    "price": "$12.88",
+    "puffs": "",
+    "nicotine": "",
+    "image": "https://www.eightvape.com/wp-content/uploads/2025/12/geek-bar-disposable-vape-black-geek-bar-digiflavor-brk-20k-disposable-battery-35754042622063-330x330.jpg",
+    "url": "https://www.eightvape.com/product/geek-bar-digiflavor-brk-20k-disposable-battery/"
+  }
+]

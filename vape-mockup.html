@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>💨 vapes</title>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+
+body {
+  font-family: 'Courier New', monospace;
+  background: #5BA3D9;
+  overflow-x: hidden;
+}
+
+/* ── WHOLE PAGE SKY ── */
+.page-sky {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+/* ── WHOLE PAGE — two cloud layers ── */
+.cloud-hero, .cloud-gallery {
+  position: absolute;
+  white-space: pre;
+  line-height: 1.45;
+  letter-spacing: 0.12em;
+  user-select: none;
+  pointer-events: none;
+  font-family: 'Courier New', monospace;
+  animation: drift linear infinite;
+}
+
+/* white clouds on blue sky */
+.cloud-hero {
+  color: rgba(255,255,255,0.88);
+  text-shadow: 0 0 10px rgba(255,255,255,0.3);
+}
+
+/* blue clouds on light gallery */
+.cloud-gallery {
+  color: rgba(74,143,196,0.55);
+}
+
+@keyframes drift {
+  from { transform: translateX(-700px); }
+  to   { transform: translateX(calc(100vw + 700px)); }
+}
+
+/* ── SECTIONS ── */
+.sky {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+/* ── NAV ── */
+.nav {
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  z-index: 30;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 28px 40px;
+}
+.nav-logo {
+  color: white;
+  font-size: 13px;
+  letter-spacing: 4px;
+  text-transform: lowercase;
+}
+.nav-links {
+  display: flex;
+  gap: 28px;
+  list-style: none;
+}
+.nav-links a {
+  color: rgba(255,255,255,0.7);
+  text-decoration: none;
+  font-size: 10px;
+  letter-spacing: 3px;
+  text-transform: lowercase;
+  transition: color 0.2s;
+}
+.nav-links a:hover { color: white; }
+
+/* ── HERO CANVAS ── */
+#hero-canvas {
+  position: relative;
+  z-index: 10;
+  cursor: grab;
+  display: block;
+}
+#hero-canvas:active { cursor: grabbing; }
+
+/* ── HERO TEXT ── */
+.hero-text {
+  position: absolute;
+  bottom: 52px;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+  z-index: 20;
+}
+.hero-text p {
+  color: rgba(255,255,255,0.6);
+  font-size: 10px;
+  letter-spacing: 4px;
+  text-transform: lowercase;
+  margin-bottom: 18px;
+}
+.scroll-arrow {
+  color: rgba(255,255,255,0.4);
+  font-size: 16px;
+  animation: bob 2.2s ease-in-out infinite;
+  display: block;
+}
+@keyframes bob {
+  0%,100% { transform: translateY(0); }
+  50%      { transform: translateY(7px); }
+}
+
+/* ── GALLERY ── */
+.gallery {
+  position: relative;
+  z-index: 1;
+  padding: 80px 56px 120px;
+  min-height: 100vh;
+  background: #EAF6FF;
+  overflow: hidden;
+}
+.gallery-clouds {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 0;
+}
+.gallery > *:not(.gallery-clouds) {
+  position: relative;
+  z-index: 1;
+}
+.gallery-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 56px;
+  border-bottom: 1px solid rgba(135,206,235,0.4);
+  padding-bottom: 16px;
+}
+.gallery-header h2 {
+  font-size: 10px;
+  letter-spacing: 5px;
+  text-transform: lowercase;
+  color: #aac8dc;
+}
+.gallery-header span {
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #cce0ee;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 48px 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.card {
+  background: transparent;
+  border: none;
+  padding: 0;
+  text-align: center;
+  cursor: pointer;
+  position: relative;
+}
+.card canvas {
+  display: block;
+  margin: 0 auto;
+  cursor: grab;
+  transition: filter 0.3s ease;
+}
+.card canvas:active { cursor: grabbing; }
+
+.card-img-wrap {
+  width: 160px;
+  height: 160px;
+  margin: 0 auto 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.3s cubic-bezier(.22,.68,0,1.2);
+}
+.card:hover .card-img-wrap {
+  transform: translateY(-6px) scale(1.05);
+}
+.card-img-wrap img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 8px 20px rgba(80,160,220,0.15));
+  transition: filter 0.3s ease;
+}
+.card:hover .card-img-wrap img {
+  filter: drop-shadow(0 16px 32px rgba(80,160,220,0.35));
+}
+.card-label {
+  font-size: 8px;
+  letter-spacing: 3px;
+  color: #b0cfe0;
+  text-transform: lowercase;
+  margin-bottom: 8px;
+}
+.card-name {
+  font-size: 11px;
+  letter-spacing: 0.5px;
+  color: #2a3d4d;
+  font-weight: bold;
+  margin-bottom: 3px;
+  line-height: 1.3;
+}
+.card-flavor {
+  font-size: 10px;
+  color: #8aacbe;
+  letter-spacing: 0.5px;
+  margin-bottom: 8px;
+}
+.card-meta {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+}
+.card-rating { color: #87CEEB; font-size: 11px; letter-spacing: 2px; }
+.card-clouds  { font-size: 9px; color: #b8daea; letter-spacing: 1px; }
+</style>
+</head>
+<body>
+
+<!-- clouds live here, fixed behind everything -->
+<div class="page-sky" id="page-sky"></div>
+
+<div class="sky">
+  <nav class="nav">
+    <div class="nav-logo">💨 vapes</div>
+    <ul class="nav-links">
+      <li><a href="#">collection</a></li>
+      <li><a href="#">brands</a></li>
+      <li><a href="#">your clouds</a></li>
+      <li><a href="#">sign in</a></li>
+    </ul>
+  </nav>
+
+  <canvas id="hero-canvas" width="520" height="520"></canvas>
+
+  <div class="hero-text">
+    <p>every vape left a cloud</p>
+    <span class="scroll-arrow">↓</span>
+  </div>
+</div>
+
+<div class="gallery">
+  <div class="gallery-clouds" id="gallery-clouds"></div>
+  <div class="gallery-header">
+    <h2>the collection</h2>
+    <span>3,247 vapes · 12,094 clouds</span>
+  </div>
+  <div class="grid" id="grid"></div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+<script>
+
+// ════════════════════════════════════════════════════════
+// ASCII PATTERN CLOUDS
+// ════════════════════════════════════════════════════════
+
+var HEAVY = ['*', 'O', 'o', '0', '@', '#'];
+var MID   = ['·', '+', '~', '-', '^', '°'];
+var LIGHT = [' ', ' ', ' ', ' ', '·', ' '];
+
+function pickChar(density) {
+  if (density > 0.68) return HEAVY[Math.floor(Math.random() * HEAVY.length)];
+  if (density > 0.35) return MID[Math.floor(Math.random() * MID.length)];
+  return LIGHT[Math.floor(Math.random() * LIGHT.length)];
+}
+
+function buildCloud(cols, rows, bump) {
+  var cx = cols / 2, cy = rows / 2;
+  var rx = cols / 2.0, ry = rows / 1.85;
+  var lines = [];
+  for (var row = 0; row < rows; row++) {
+    var line = '';
+    for (var col = 0; col < cols; col++) {
+      var nx = (col - cx) / rx;
+      var ny = (row - cy) / ry;
+      var dist = Math.sqrt(nx*nx + ny*ny);
+      var noise = bump * (
+        Math.sin(col * 0.6  + row * 0.35) * 0.28 +
+        Math.sin(col * 0.25 - row * 0.7 ) * 0.20 +
+        Math.sin(col * 1.1  + row * 0.18) * 0.12
+      );
+      var density = 1.0 - (dist + noise);
+      line += density < 0.05 ? ' ' : pickChar(density);
+    }
+    lines.push(line);
+  }
+  return lines.join('\n');
+}
+
+// Hero clouds — white on blue
+// Spread across 12 vertical slots, sized so they don't collide
+var HERO_CFGS = [
+  { cols:36, rows:6,  bump:0.5, fs:15, op:0.85, dur:70, delay:0    },
+  { cols:28, rows:5,  bump:0.4, fs:13, op:0.72, dur:88, delay:-24  },
+  { cols:42, rows:7,  bump:0.55,fs:16, op:0.82, dur:62, delay:-44  },
+  { cols:24, rows:5,  bump:0.38,fs:13, op:0.65, dur:95, delay:-12  },
+  { cols:38, rows:6,  bump:0.48,fs:14, op:0.78, dur:74, delay:-56  },
+  { cols:32, rows:6,  bump:0.52,fs:15, op:0.80, dur:68, delay:-32  },
+  { cols:26, rows:5,  bump:0.42,fs:13, op:0.68, dur:82, delay:-8   },
+  { cols:44, rows:7,  bump:0.58,fs:16, op:0.86, dur:58, delay:-50  },
+];
+// Evenly distribute tops so they never overlap (hero is 100vh)
+var HERO_TOPS = ['5%','17%','30%','43%','55%','67%','79%','90%'];
+
+var heroSky = document.getElementById('page-sky');
+HERO_CFGS.forEach(function(cfg, i) {
+  var el = document.createElement('div');
+  el.className = 'cloud-hero';
+  el.textContent = buildCloud(cfg.cols, cfg.rows, cfg.bump);
+  el.style.top = HERO_TOPS[i];
+  el.style.fontSize = cfg.fs + 'px';
+  el.style.opacity = cfg.op;
+  el.style.animationDuration = cfg.dur + 's';
+  el.style.animationDelay = cfg.delay + 's';
+  heroSky.appendChild(el);
+});
+
+// Gallery clouds — blue on white, same layout logic
+var GAL_CFGS = [
+  { cols:34, rows:6,  bump:0.5, fs:14, op:0.50, dur:75, delay:-18 },
+  { cols:26, rows:5,  bump:0.4, fs:12, op:0.42, dur:92, delay:-6  },
+  { cols:40, rows:7,  bump:0.55,fs:15, op:0.48, dur:65, delay:-40 },
+  { cols:22, rows:4,  bump:0.38,fs:12, op:0.38, dur:100,delay:-28 },
+  { cols:36, rows:6,  bump:0.48,fs:14, op:0.45, dur:78, delay:-52 },
+  { cols:30, rows:5,  bump:0.52,fs:13, op:0.46, dur:70, delay:-14 },
+];
+var GAL_TOPS = ['8%','24%','40%','58%','73%','88%'];
+
+var galSky = document.getElementById('gallery-clouds');
+GAL_CFGS.forEach(function(cfg, i) {
+  var el = document.createElement('div');
+  el.className = 'cloud-gallery';
+  el.textContent = buildCloud(cfg.cols, cfg.rows, cfg.bump);
+  el.style.top = GAL_TOPS[i];
+  el.style.fontSize = cfg.fs + 'px';
+  el.style.opacity = cfg.op;
+  el.style.animationDuration = cfg.dur + 's';
+  el.style.animationDelay = cfg.delay + 's';
+  galSky.appendChild(el);
+});
+
+
+// ════════════════════════════════════════════════════════
+// VAPE BUILDER
+// ════════════════════════════════════════════════════════
+
+function buildVapeMesh(color, accentColor) {
+  accentColor = accentColor || 0x1a1a2e;
+  var group   = new THREE.Group();
+  var bodyMat = new THREE.MeshStandardMaterial({ color:color, roughness:0.15, metalness:0.55 });
+  var darkMat = new THREE.MeshStandardMaterial({ color:accentColor, roughness:0.4, metalness:0.5 });
+  var ledMat  = new THREE.MeshStandardMaterial({ color:0x00e5ff, emissive:0x00e5ff, emissiveIntensity:2 });
+
+  group.add(new THREE.Mesh(new THREE.CylinderGeometry(0.38,0.42,3.8,48), bodyMat));
+  var top = new THREE.Mesh(new THREE.CylinderGeometry(0.18,0.36,0.45,32), darkMat);
+  top.position.y = 2.12; group.add(top);
+  var tip = new THREE.Mesh(new THREE.CylinderGeometry(0.10,0.18,0.18,32), darkMat);
+  tip.position.y = 2.44; group.add(tip);
+  var bot = new THREE.Mesh(new THREE.CylinderGeometry(0.40,0.38,0.18,32), darkMat);
+  bot.position.y = -1.99; group.add(bot);
+  var led = new THREE.Mesh(new THREE.CircleGeometry(0.08,16), ledMat);
+  led.position.y = -2.09; led.rotation.x = -Math.PI/2; group.add(led);
+  return group;
+}
+
+function addLights(scene) {
+  scene.add(new THREE.AmbientLight(0xffffff, 0.6));
+  var key = new THREE.DirectionalLight(0xffffff, 1.4);
+  key.position.set(3,6,5); scene.add(key);
+  var rim = new THREE.DirectionalLight(0x87ceeb, 0.8);
+  rim.position.set(-4,0,-3); scene.add(rim);
+  var fill = new THREE.PointLight(0xaaccff, 0.5, 12);
+  fill.position.set(-2,2,4); scene.add(fill);
+}
+
+
+// ════════════════════════════════════════════════════════
+// TRACKBALL
+// ════════════════════════════════════════════════════════
+
+function makeTrackball(canvas, vape, idleSpeedY) {
+  idleSpeedY = idleSpeedY || 0.003;
+  var quat  = new THREE.Quaternion();
+  var axisY = new THREE.Vector3(0,1,0);
+  var axisX = new THREE.Vector3(1,0,0);
+  var dragging = false, px=0, py=0, velX=0, velY=0;
+
+  function applyDelta(dx, dy) {
+    quat.premultiply(new THREE.Quaternion().setFromAxisAngle(axisY, dx*0.013));
+    quat.premultiply(new THREE.Quaternion().setFromAxisAngle(axisX, dy*0.013));
+  }
+
+  canvas.addEventListener('mousedown', function(e){ dragging=true; px=e.clientX; py=e.clientY; velX=0; velY=0; });
+  window.addEventListener('mousemove', function(e){
+    if(!dragging) return;
+    velX=e.clientX-px; velY=e.clientY-py;
+    applyDelta(velX,velY); px=e.clientX; py=e.clientY;
+  });
+  window.addEventListener('mouseup', function(){ dragging=false; });
+
+  return {
+    tick: function() {
+      if(!dragging) {
+        velX*=0.90; velY*=0.90;
+        velX+=(idleSpeedY*55-velX)*0.01;
+        velY*=0.98;
+        applyDelta(velX,velY);
+      }
+      vape.quaternion.copy(quat);
+    },
+    kickVelocity: function(vx,vy){ velX=vx; velY=vy; }
+  };
+}
+
+
+// ════════════════════════════════════════════════════════
+// HERO
+// ════════════════════════════════════════════════════════
+
+window.addEventListener('load', function() {
+  var canvas = document.getElementById('hero-canvas');
+  var renderer = new THREE.WebGLRenderer({ canvas:canvas, alpha:true, antialias:true });
+  renderer.setSize(520,520);
+  renderer.setPixelRatio(Math.min(devicePixelRatio,2));
+  var scene  = new THREE.Scene();
+  var camera = new THREE.PerspectiveCamera(38,1,0.1,100);
+  camera.position.z = 7.5;
+  addLights(scene);
+  var vape = buildVapeMesh(0xff6eb4);
+  scene.add(vape);
+  var tb = makeTrackball(canvas, vape, 0.003);
+  (function animate(){ requestAnimationFrame(animate); tb.tick(); renderer.render(scene,camera); })();
+
+
+  // ════════════════════════════════════════════════════════
+  // GALLERY — real scraped data
+  // ════════════════════════════════════════════════════════
+
+  var VAPES = [
+    {name:'Foger Switch Pro 30K', flavor:'Blue Rancher', stars:5, reviews:'352', puffs:'?', img:'vape-images/foger-switch-pro-30k.jpg', nFlavors:52},
+    {name:'Geek Bar Pulse X 25000', flavor:'Pink&Blue', stars:5, reviews:'346', puffs:'25000', img:'vape-images/geek-bar-pulse-x-25000.jpg', nFlavors:60},
+    {name:'Geek Bar Pulse 15000', flavor:'B-Burst', stars:5, reviews:'492', puffs:'15000', img:'vape-images/geek-bar-pulse-15000.jpg', nFlavors:50},
+    {name:'MOTI NOVA 50K', flavor:'Blue Razz Ice', stars:5, reviews:'105', puffs:'50000', img:'vape-images/moti-nova-50k.jpg', nFlavors:13},
+    {name:'VOOPOO NEXA Ultra 50K', flavor:'B-Pop', stars:5, reviews:'60', puffs:'50000', img:'vape-images/voopoo-nexa-ultra-50k.webp', nFlavors:34},
+    {name:'Foger Switch Pro 30K', flavor:'Blue Rancher', stars:5, reviews:'52', puffs:'30000', img:'vape-images/foger-switch-pro-30k.jpg', nFlavors:51},
+    {name:'Vaporesso DOJO iMate X 20K', flavor:'Baja Splash MTD', stars:4, reviews:'6', puffs:'?', img:'vape-images/vaporesso-dojo-imate-x-20k.jpg', nFlavors:18},
+    {name:'Lost Mary MT35000 Turbo', flavor:'Baja Splash', stars:5, reviews:'59', puffs:'35000', img:'vape-images/lost-mary-mt35000-turbo.webp', nFlavors:35},
+    {name:'Lost Mary Nera Fullview 70K', flavor:'Pink&Blue', stars:5, reviews:'8', puffs:'?', img:'vape-images/lost-mary-nera-fullview-70k.webp', nFlavors:22},
+    {name:'Vaporesso DOJO iMate X 40K', flavor:'Baja Splash MTD', stars:5, reviews:'4', puffs:'?', img:'vape-images/vaporesso-dojo-imate-x-40k.webp', nFlavors:23},
+    {name:'DOJO Sphere S 40K', flavor:'Blue Razz Ice', stars:5, reviews:'4', puffs:'40000', img:'vape-images/dojo-sphere-s-40k.jpg', nFlavors:19},
+    {name:'Foger Bit 35K', flavor:'Banana Taffy Freeze', stars:5, reviews:'16', puffs:'35000', img:'vape-images/foger-bit-35k.webp', nFlavors:23},
+    {name:'Lost Mary Nera Fullview 70K Disposable Kit', flavor:'Blackberry Blueberry & Blue Ra', stars:5, reviews:'10', puffs:'70000', img:'vape-images/lost-mary-nera-fullview-70k-disposable-kit.jpg', nFlavors:18},
+    {name:'Vaporesso DOJO iMate X 40K Disposable Kit', flavor:'Baja Splash MTD', stars:5, reviews:'8', puffs:'40000', img:'vape-images/vaporesso-dojo-imate-x-40k-disposable-kit.webp', nFlavors:16},
+    {name:'DOJO Sphere S 40K', flavor:'Blue Razz Ice', stars:4, reviews:'2', puffs:'40000', img:'vape-images/dojo-sphere-s-40k.jpg', nFlavors:13},
+    {name:'VOOPOO NEXA Ultra II 50K', flavor:'Black Cherry', stars:5, reviews:'6', puffs:'50000', img:'vape-images/voopoo-nexa-ultra-ii-50k.webp', nFlavors:18},
+    {name:'Off-Stamp X-CUBE Crystal 35K Disposable Kit', flavor:'Bangin\' Strawberry', stars:5, reviews:'4', puffs:'35000', img:'vape-images/off-stamp-x-cube-crystal-35k-disposable-kit.webp', nFlavors:19},
+    {name:'SKE CRYSTAL VISION 30K', flavor:'Blue Raspberry', stars:4, reviews:'0', puffs:'30000', img:'vape-images/ske-crystal-vision-30k.webp', nFlavors:6},
+    {name:'Pyne Pod Click 40K', flavor:'Banana Taffy Frosty', stars:5, reviews:'4', puffs:'40000', img:'vape-images/pyne-pod-click-40k.webp', nFlavors:26},
+    {name:'JNR Stellarc 100K Disposable Kit', flavor:'Blue Razz Ice', stars:5, reviews:'7', puffs:'100000', img:'vape-images/jnr-stellarc-100k-disposable-kit.webp', nFlavors:12},
+    {name:'VOOPOO NEXA PIX 35K', flavor:'Blue Razz Ice', stars:5, reviews:'13', puffs:'35000', img:'vape-images/voopoo-nexa-pix-35k.webp', nFlavors:18},
+    {name:'iJoy XP50000', flavor:'Arabica Coffee', stars:5, reviews:'3', puffs:'50000', img:'vape-images/ijoy-xp50000.jpeg', nFlavors:18},
+    {name:'Off-Stamp X-CUBE Ice 25K', flavor:'Apple Pear', stars:5, reviews:'3', puffs:'?', img:'vape-images/off-stamp-x-cube-ice-25k.webp', nFlavors:13},
+    {name:'Oxbar ASTRO MAZE 50K NIC Control', flavor:'American Red Tobacco', stars:5, reviews:'4', puffs:'50000', img:'vape-images/oxbar-astro-maze-50k-nic-control.webp', nFlavors:20},
+    {name:'Geek Bar Hookah X 25K Disposable', flavor:'Bali', stars:5, reviews:'1', puffs:'25000', img:'vape-images/geek-bar-hookah-x-25k-disposable.webp', nFlavors:13},
+    {name:'Rodman MVP 65K Ice Control', flavor:'Blue Razzberry', stars:5, reviews:'3', puffs:'65000', img:'vape-images/rodman-mvp-65k-ice-control.jpg', nFlavors:18},
+    {name:'Off-Stamp X-CUBE Sweet 25K', flavor:'Lemon Noggin (Lemon Heads)', stars:4, reviews:'2', puffs:'?', img:'vape-images/off-stamp-x-cube-sweet-25k.jpeg', nFlavors:13},
+    {name:'Vozol Mega 50K', flavor:'Blue Razz Ice', stars:4, reviews:'0', puffs:'?', img:'vape-images/vozol-mega-50k.webp', nFlavors:6},
+    {name:'Dinner Lady GALAX 60K', flavor:'Berry Candy', stars:5, reviews:'1', puffs:'60000', img:'vape-images/dinner-lady-galax-60k.webp', nFlavors:14},
+    {name:'Pyne Pod Click 40K', flavor:'Banana Taffy Frosty', stars:4, reviews:'0', puffs:'?', img:'vape-images/pyne-pod-click-40k.webp', nFlavors:22},
+    {name:'Vapgo PUFFUP vilso NIX 25K', flavor:'Blue Razz Ice', stars:5, reviews:'8', puffs:'25000', img:'vape-images/vapgo-puffup-vilso-nix-25k.jpg', nFlavors:13},
+    {name:'Lost Mary Ultrasonic 35K', flavor:'Blue Razz Ice', stars:5, reviews:'0', puffs:'35000', img:'vape-images/lost-mary-ultrasonic-35k.webp', nFlavors:10},
+    {name:'DOJO PIXEL 35000', flavor:'Blue Razz Ice', stars:5, reviews:'10', puffs:'35000', img:'vape-images/dojo-pixel-35000.webp', nFlavors:13},
+    {name:'REIGN BAR Mana 50K SWEET-ICE Control Disposa', flavor:'Blue Razz Ice', stars:4, reviews:'0', puffs:'50000', img:'vape-images/reign-bar-mana-50k-sweet-ice-control-disposable.webp', nFlavors:10},
+    {name:'REIGN BAR Palette 50K Flavor-Switchable Disp', flavor:'Blue Razz Ice', stars:4, reviews:'0', puffs:'50000', img:'vape-images/reign-bar-palette-50k-flavor-switchable-disposable.webp', nFlavors:10},
+    {name:'Off-Stamp X-CUBE Classic 25K', flavor:'Blue Razz Ice', stars:5, reviews:'1', puffs:'?', img:'vape-images/off-stamp-x-cube-classic-25k.jpg', nFlavors:11},
+    {name:'Off-Stamp X-CUBE 25K Disposable Kit', flavor:'Bangin\' Peach', stars:4, reviews:'6', puffs:'25000', img:'vape-images/off-stamp-x-cube-25k-disposable-kit.webp', nFlavors:9},
+    {name:'Adjust Myrusher 40K', flavor:'Blue Razz Ice', stars:5, reviews:'24', puffs:'40000', img:'vape-images/adjust-myrusher-40k.webp', nFlavors:10},
+    {name:'Vaporesso DOJO iMate X 20K Disposable Kit', flavor:'Mango Straw', stars:5, reviews:'22', puffs:'20000', img:'vape-images/vaporesso-dojo-imate-x-20k-disposable-kit.jpg', nFlavors:10},
+    {name:'Vozol Mega 50K Disposable Kit', flavor:'Hawaiian Pineapple Paradise', stars:4, reviews:'1', puffs:'50000', img:'vape-images/vozol-mega-50k-disposable-kit.webp', nFlavors:9},
+    {name:'Suonon Donete 50K', flavor:'B Burst', stars:5, reviews:'9', puffs:'50000', img:'vape-images/suonon-donete-50k.jpg', nFlavors:18},
+    {name:'Oxbar X Pod Juice Magic Maze 2.0 30K', flavor:'Clear Blue', stars:5, reviews:'11', puffs:'30000', img:'vape-images/oxbar-x-pod-juice-magic-maze-2-0-30k.jpg', nFlavors:6},
+    {name:'One Tank 40K Ice Control', flavor:'Blue Razz', stars:5, reviews:'1', puffs:'40000', img:'vape-images/one-tank-40k-ice-control.webp', nFlavors:18},
+    {name:'OVNS Puff Geek Truth Puff', flavor:'Blueberry Sour Raspberry', stars:5, reviews:'1', puffs:'?', img:'vape-images/ovns-puff-geek-truth-puff.webp', nFlavors:14},
+    {name:'Flum Pebble', flavor:'Aperol Spritz', stars:5, reviews:'128', puffs:'6000', img:'vape-images/flum-pebble.jpg', nFlavors:9},
+    {name:'Vapgo VIRAL 50K SWEET-ICE-NIC Control', flavor:'Georgia Peach Ice', stars:5, reviews:'5', puffs:'50000', img:'vape-images/vapgo-viral-50k-sweet-ice-nic-control.jpg', nFlavors:6},
+    {name:'Puffmi Flora 40K', flavor:'Fcuking FAB', stars:4, reviews:'0', puffs:'40000', img:'vape-images/puffmi-flora-40k.webp', nFlavors:4},
+    {name:'iJoy XP50000', flavor:'Blue Razz Ice', stars:4, reviews:'0', puffs:'50000', img:'vape-images/ijoy-xp50000.jpg', nFlavors:10},
+    {name:'VAPGO Chill Shisha 30K Ice Control', flavor:'Grape Mint', stars:4, reviews:'1', puffs:'30000', img:'vape-images/vapgo-chill-shisha-30k-ice-control.webp', nFlavors:6},
+    {name:'Raz VUE 50K Disposable Kit', flavor:'Blue Raz Ice', stars:4, reviews:'0', puffs:'50000', img:'vape-images/raz-vue-50k-disposable-kit.jpg', nFlavors:10},
+    {name:'iJoy XP100K', flavor:'Arabica Coffee', stars:4, reviews:'0', puffs:'?', img:'vape-images/ijoy-xp100k.jpg', nFlavors:15},
+    {name:'iJoy XP35000', flavor:'Watermelon Ice', stars:4, reviews:'0', puffs:'35000', img:'vape-images/ijoy-xp35000.jpg', nFlavors:10},
+    {name:'Geek Bar Mate 60K Disposable Kit', flavor:'Amazon Lemonade', stars:4, reviews:'0', puffs:'60000', img:'vape-images/geek-bar-mate-60k-disposable-kit.jpg', nFlavors:12},
+    {name:'Raz VUE 50K', flavor:'Blue Raz Ice', stars:4, reviews:'0', puffs:'?', img:'vape-images/raz-vue-50k.jpg', nFlavors:10},
+    {name:'Flum UT Bar 50K Disposable', flavor:'Aloe Grape', stars:4, reviews:'0', puffs:'50000', img:'vape-images/flum-ut-bar-50k-disposable.jpg', nFlavors:42},
+    {name:'Geek Bar Digiflavor BRK 20k Disposable Batte', flavor:'Black (Battery)', stars:4, reviews:'0', puffs:'?', img:'vape-images/geek-bar-digiflavor-brk-20k-disposable-battery.jpg', nFlavors:1},
+  ];
+
+  var SPIN_MODES = [
+    {vx:2.2,vy:0},{vx:-2.2,vy:0},{vx:0,vy:1.8},
+    {vx:1.6,vy:1.2},{vx:-1.6,vy:-1.2},{vx:2.8,vy:0.6},
+    {vx:-1.0,vy:1.8},{vx:1.2,vy:-1.4},
+  ];
+
+  var grid = document.getElementById('grid');
+  VAPES.forEach(function(v, i) {
+    var card = document.createElement('div');
+    card.className = 'card';
+    var stars = '★'.repeat(v.stars) + '☆'.repeat(5-v.stars);
+    var puffLabel = v.puffs && v.puffs !== '?' ? v.puffs.replace(/\B(?=(\d{3})+(?!\d))/g,',') + ' puffs' : '';
+    card.innerHTML =
+      '<div class="card-label">no.' + String(i+1).padStart(3,'0') + '</div>' +
+      '<div class="card-img-wrap">' +
+        '<img src="' + v.img + '" alt="' + v.name + '" loading="lazy"/>' +
+      '</div>' +
+      '<div class="card-name">' + v.name + '</div>' +
+      '<div class="card-flavor">' + v.flavor + '</div>' +
+      '<div class="card-meta">' +
+        '<span class="card-rating">' + stars + '</span>' +
+        '<span class="card-clouds">' + (puffLabel || ('&#9729; ' + v.nFlavors + ' flavors')) + '</span>' +
+      '</div>';
+    grid.appendChild(card);
+  });
+});
+
+</script>
+</body>
+</html>
